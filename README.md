@@ -27,7 +27,3 @@ Computer Science Student
 ## Projects
 
 Currently building and documenting projects as I learn.
-
-## Contact
-
-- LinkedIn: Coming soon
