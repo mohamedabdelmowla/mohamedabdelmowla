@@ -27,3 +27,5 @@ Computer Science Student
 ## Projects
 
 Currently building and documenting projects as I learn.
+
+More projects coming soon.
